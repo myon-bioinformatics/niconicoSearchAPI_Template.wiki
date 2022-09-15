@@ -1,4 +1,6 @@
 #Required parameters when we use ?
 You must post "q","target","_sort","_context"(hereinafter 4 params) are required at least.
+
 Example: {"q":"初音ミク","targets":"title","_sort":"-viewCounter","_context":"Mac PC"}
-Reference: 
+
+Reference: https://site.nicovideo.jp/search-api-docs/snapshot
