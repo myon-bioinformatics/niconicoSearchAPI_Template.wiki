@@ -1,0 +1,1 @@
+Tips for "niconico Snapshot SearchAPI v2"
